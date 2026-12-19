@@ -27,16 +27,6 @@ Create a local environment file:
 Copy-Item .env.example .env
 ```
 
-The default values target the public OrangeHRM demo:
-
-| Variable | Default |
-| --- | --- |
-| `HRM_BASE_URL` | `https://opensource-demo.orangehrmlive.com` |
-| `HRM_USERNAME` | `Admin` |
-| `HRM_PASSWORD` | `admin123` |
-
-Update these values in `.env` when targeting a different OrangeHRM instance.
-
 ## Run Tests
 
 Run all tests:
